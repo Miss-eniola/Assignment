@@ -1,5 +1,2 @@
-# GET http://localhost:3000/api/names
-# Content-Type: application/json
-
-POST http://localhost:3000/api/names/2
-Content-Type: application/json 
+GET http://localhost:3000/api/names/2
+Content-Type: application/json
